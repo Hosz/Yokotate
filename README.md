@@ -1,6 +1,6 @@
 <div align="center">
 
-# LootFlow (Yokotate)
+# Yokotate
 
 **Personal & Couple Zero-Based Financial Planning Platform with a Dual-Lens Architecture**
 
@@ -25,7 +25,7 @@
 
 ### Overview
 
-**LootFlow (Yokotate)** is a couple-focused personal finance and budgeting platform built around **Zero-Based Budgeting (ZBB)** and a **Dual-Lens UI**:
+**Yokotate** is a couple-focused personal finance and budgeting platform built around **Zero-Based Budgeting (ZBB)** and a **Dual-Lens UI**:
 
 - **Executive Mode (Financial Cockpit):** A direct, analytical HTML/DOM-only interface structured across three time horizons—**Present** (daily purchasing power, envelope burn rates, triage queue, partner settlement balance), **Future** (due-date radar, committed installments, end-of-month projection, goal timelines), and **Past** (budget vs. actual, anomaly alerts, searchable consolidated ledger). No Canvas, WebGL, or pixel-art assets are loaded in this mode.
 - **Tycoon Mode (Tokyo Pixel Art City):** An isometric pixel-art city (`32x32` / `64x64`, `image-rendering: pixelated`) driven asynchronously by domain events. Each partner manages an isolated personal district linked by an intercity railway to a shared **Metropolitan Plaza** representing the Shared Vault and joint megaprojects.
@@ -106,7 +106,7 @@ Licensed under the [MIT License](./LICENSE) — Copyright (c) 2026 Hosz.
 
 ### Visão Geral
 
-O **LootFlow (Yokotate)** é uma plataforma de planejamento e gestão financeira pessoal voltada para casais, baseada na metodologia de **Orçamento Base Zero (OBZ)** e estruturada sobre uma **Arquitetura de Duplo Modo (Dual-Lens UI)**:
+O **Yokotate** é uma plataforma de planejamento e gestão financeira pessoal voltada para casais, baseada na metodologia de **Orçamento Base Zero (OBZ)** e estruturada sobre uma **Arquitetura de Duplo Modo (Dual-Lens UI)**:
 
 - **Modo Executivo (Cockpit Financeiro):** Interface analítica renderizada exclusivamente em HTML/DOM nativos (sem Canvas, WebGL ou tilesets), organizada em três horizontes temporais: **Presente** (poder de compra diário, *burn rate* dos envelopes, fila de triagem e balanço do casal), **Futuro** (radar de vencimentos, parcelas comprometidas, projeção de fechamento e linha do tempo de metas) e **Passado** (realizado vs. orçado, variação de despesas e extrato consolidado).
 - **Modo Tycoon (Cidade em Pixel Art):** Representação isométrica inspirada em Tóquio (`32x32` / `64x64`, `image-rendering: pixelated`) atualizada assincronamente por eventos de domínio. Cada parceiro possui seu distrito individual isolado, conectado por linha férrea a uma **Praça Central Metropolitana** compartilhada (Cofre Conjunto e megaprojetos).
