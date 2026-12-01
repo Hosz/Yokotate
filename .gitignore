@@ -1,0 +1,74 @@
+# ================================
+# Documentos do projeto
+# ================================
+docs/
+*.pdf
+*.doc
+*.docx
+
+# ================================
+# Variáveis de ambiente e segredos
+# ================================
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+*.secret
+
+# Configurações locais / sensíveis do Spring Boot
+application-local.properties
+application-local.yml
+application-local.yaml
+application-prod.properties
+application-prod.yml
+application-prod.yaml
+application-secrets.*
+
+# ================================
+# Chaves, certificados e keystores
+# (JWT, AES-256-GCM, Open Finance mTLS)
+# ================================
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+id_rsa*
+id_ed25519*
+
+# ================================
+# Dados financeiros, uploads e backups locais
+# ================================
+*.ofx
+*.qfx
+uploads/
+exports/
+backups/
+*.dump
+*.bak
+
+# ================================
+# Volumes locais, logs e temporários
+# ================================
+.pgdata/
+.redis-data/
+logs/
+*.log
+tmp/
+temp/
+
+# ================================
+# Sistema operacional e IDEs
+# ================================
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json

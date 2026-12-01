@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+}
+
+/* RNF08: Renderização nítida de sprites/tilesets 32x32 e 64x64 em telas Retina/4K */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
