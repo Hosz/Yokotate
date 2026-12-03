@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    hikari:
+      leak-detection-threshold: 10000
+
+yokotate:
+  security:
+    require-https: false

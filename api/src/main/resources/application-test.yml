@@ -1,0 +1,18 @@
+spring:
+  config:
+    import: []
+
+yokotate:
+  cors:
+    allowed-origins: http://localhost:5173
+  security:
+    require-https: false
+  jwt:
+    # Chave exclusiva para suíte de testes automatizados (256 bits)
+    secret: dGVzdC1vbmx5LXlva290YXRlLWp3dC1zZWNyZXQta2V5LTI1Ni1iaXRzLTAxMjM0NTY3ODk=
+    issuer: https://api.yokotate.test
+    audience: yokotate-app-test
+  crypto:
+    # Chave AES-256 exclusiva para suíte de testes (32 bytes em Base64)
+    aes-master-key-base64: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=
+    key-version: 1
