@@ -111,3 +111,7 @@ yokotate:
       jwk-set-uri: ${GOOGLE_OAUTH2_JWK_SET_URI:https://www.googleapis.com/oauth2/v3/certs}
       user-info-uri: ${GOOGLE_OAUTH2_USER_INFO_URI:https://openidconnect.googleapis.com/v1/userinfo}
       issuer-uri: ${GOOGLE_OAUTH2_ISSUER_URI:https://accounts.google.com}
+  fx:
+    ptax-enabled: ${FX_PTAX_ENABLED:false}
+    bcb-ptax-base-url: ${FX_BCB_PTAX_BASE_URL:https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata}
+    timeout-seconds: ${FX_PTAX_TIMEOUT_SECONDS:4}
