@@ -90,3 +90,24 @@ yokotate:
   crypto:
     aes-master-key-base64: ${AES_MASTER_KEY_BASE64:}
     key-version: ${AES_KEY_VERSION:1}
+  rate-limit:
+    login-ip-max-attempts: ${RATE_LIMIT_LOGIN_IP_MAX:15}
+    login-ip-window-seconds: ${RATE_LIMIT_LOGIN_IP_WINDOW_SECONDS:300}
+    login-identity-max-attempts: ${RATE_LIMIT_LOGIN_ID_MAX:8}
+    login-identity-window-seconds: ${RATE_LIMIT_LOGIN_ID_WINDOW_SECONDS:300}
+    register-ip-max-attempts: ${RATE_LIMIT_REGISTER_IP_MAX:5}
+    register-ip-window-seconds: ${RATE_LIMIT_REGISTER_IP_WINDOW_SECONDS:900}
+    refresh-ip-max-attempts: ${RATE_LIMIT_REFRESH_IP_MAX:30}
+    refresh-ip-window-seconds: ${RATE_LIMIT_REFRESH_IP_WINDOW_SECONDS:300}
+    oauth2-exchange-ip-max-attempts: ${RATE_LIMIT_OAUTH2_EXCHANGE_IP_MAX:15}
+    oauth2-exchange-ip-window-seconds: ${RATE_LIMIT_OAUTH2_EXCHANGE_IP_WINDOW_SECONDS:300}
+  oauth2:
+    frontend-callback-uri: ${OAUTH2_FRONTEND_CALLBACK_URI:http://localhost:5173/auth/callback}
+    google:
+      client-id: ${GOOGLE_CLIENT_ID:}
+      client-secret: ${GOOGLE_CLIENT_SECRET:}
+      authorization-uri: ${GOOGLE_OAUTH2_AUTHORIZATION_URI:https://accounts.google.com/o/oauth2/v2/auth}
+      token-uri: ${GOOGLE_OAUTH2_TOKEN_URI:https://oauth2.googleapis.com/token}
+      jwk-set-uri: ${GOOGLE_OAUTH2_JWK_SET_URI:https://www.googleapis.com/oauth2/v3/certs}
+      user-info-uri: ${GOOGLE_OAUTH2_USER_INFO_URI:https://openidconnect.googleapis.com/v1/userinfo}
+      issuer-uri: ${GOOGLE_OAUTH2_ISSUER_URI:https://accounts.google.com}

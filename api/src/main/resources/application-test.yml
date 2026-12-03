@@ -16,3 +16,8 @@ yokotate:
     # Chave AES-256 exclusiva para suíte de testes (32 bytes em Base64)
     aes-master-key-base64: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=
     key-version: 1
+  oauth2:
+    frontend-callback-uri: http://localhost:5173/auth/callback
+    google:
+      client-id: test-google-client-id
+      client-secret: test-google-client-secret
